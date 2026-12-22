@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinguaMarathon</title>
+<meta name="description" content="Learn languages through your own life.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2340d8">
+<meta name="apple-mobile-web-app-title" content="LinguaMarathon">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<script>
+// Opened from the home-screen icon: go straight to the app.
+const APP = 'https://claude.ai/artifact/7EJ4QJMq7VwM5iA3fKbnot';
+if (new URLSearchParams(location.search).has('go')) location.replace(APP);
+</script>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:linear-gradient(#2f50f0,#1a2fa8);color:#fff;font:17px/1.5 system-ui,sans-serif;text-align:center}
+main{padding:24px;max-width:26em}
+img{width:128px;height:128px;border-radius:30px;box-shadow:0 14px 34px #060c3480}
+h1{font-size:34px;line-height:1.1;margin:20px 0 8px}
+a{display:inline-block;margin:20px 0;padding:13px 26px;border-radius:99px;background:linear-gradient(#fff,#e6eaf2);color:#1f4fd1;font-weight:700;font-style:italic;text-decoration:none;box-shadow:0 3px 0 #c3cad9}
+a:focus-visible{outline:3px solid #ffd23f;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<img src="icon-192.png" alt="">
+<h1>LinguaMarathon</h1>
+<p id="how">To put the icon on your phone, open your browser menu and choose “Add to home screen”.</p>
+<a id="open" href="https://claude.ai/artifact/7EJ4QJMq7VwM5iA3fKbnot">Open the app</a>
+</main>
+<script>
+if ((navigator.language || '').startsWith('fr')) {
+  document.documentElement.lang = 'fr';
+  document.getElementById('how').textContent = 'Pour mettre l’icône sur votre téléphone, ouvrez le menu du navigateur et choisissez « Ajouter à l’écran d’accueil ».';
+  document.getElementById('open').textContent = 'Ouvrir l’application';
+}
+</script>
+</body>
+</html>
